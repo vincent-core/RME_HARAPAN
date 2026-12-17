@@ -3,7 +3,7 @@ color 0B
 title Update Aplikasi RME RS HARAPAN PEMATANGSIANTAR
 cls
 
-set file_url=http://192.168.0.1:8181/app/images/files/RME_VITA.zip
+set file_url=http://192.168.0.1:8181/app/images/files/RME_HARAPAN.zip
 set download_path=D:\HIS\RME_HARAPAN-master.zip
 set temp_extract=D:\HIS\update_temp
 set app_folder=D:\HIS\RME HARAPAN
